@@ -353,14 +353,14 @@ document.getElementById("qs").innerHTML = qs.map(([q, a]) => `<details><summary>
 
 // Point-of-view example (fictional family)
 const people = [
-  {id: "h", name: "Henry Walsh", yrs: "1898–1971", ini: "HW"},
-  {id: "r", name: "Ruth (Walsh) Carter", yrs: "1924–2010", ini: "RC"},
-  {id: "j", name: "James Walsh", yrs: "1927–2004", ini: "JW"},
+  {id: "h", name: "Henry Walsh", yrs: "1921–1998", ini: "HW"},
+  {id: "r", name: "Ruth (Walsh) Carter", yrs: "b. 1950", ini: "RC"},
+  {id: "j", name: "James Walsh", yrs: "b. 1953", ini: "JW"},
 ];
 const viewers = [
-  {key: "you", tab: "You", note: "You're Ruth's grandson.", rel: {h: "Your great-grandfather", r: "Your grandmother", j: "Your great-uncle"}, me: "r"},
-  {key: "cousin", tab: "Your cousin", note: "Your cousin is James's granddaughter.", rel: {h: "Her great-grandfather", r: "Her great-aunt", j: "Her grandfather"}, me: "j"},
-  {key: "mom", tab: "Your mom", note: "Your mom is Ruth's daughter.", rel: {h: "Her grandfather", r: "Her mother", j: "Her uncle"}, me: "r"},
+  {key: "you", tab: "You", note: "You're Ruth's son.", rel: {h: "Your grandfather", r: "Your mother", j: "Your uncle"}, me: "r"},
+  {key: "cousin", tab: "Your cousin", note: "Your cousin is James's daughter. You share a grandfather.", rel: {h: "Her grandfather", r: "Her aunt", j: "Her father"}, me: "j"},
+  {key: "mom", tab: "Your mom", note: "Your mom is Henry's daughter.", rel: {h: "Her father", r: "That's her", j: "Her brother"}, me: "r"},
 ];
 let vIdx = 0;
 function renderPov() {
