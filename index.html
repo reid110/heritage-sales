@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heritage Project: Your Family's Website</title>
+<meta name="description" content="A private website for your family's whole history, built from your Ancestry tree. $1,000 one time, up to 25 family members, 3 months of support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a15);--ink:light-dark(#16201b,#e9efe9);--soft:light-dark(#4b5a52,#a9b8ae);--green:light-dark(#1d4a38,#163a2c);--green2:light-dark(#2a6249,#24543f);--brass:#b8913f;--line:light-dark(#dfe6e1,#25362d);--tint:light-dark(#f3f6f3,#14231c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px)}h3{font-size:21px;line-height:1.25}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1160px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:8px;background:var(--brass);color:#16201b;font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#cba453}.btn.ghost{background:transparent;color:#f4f1e8;border:2px solid #e6cf97;margin-left:10px}.btn.ghost:hover{background:rgba(230,207,151,.15)}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--green);color:#f4f1e8}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{font-family:"Libre Caslon Text",serif;font-size:19px;color:#e6cf97;margin-bottom:28px}
+.hero h1{font-size:clamp(36px,5vw,52px);color:#fff}
+.lede{font-size:19px;color:#d8e3dc;margin:18px 0 26px;max-width:34em}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:22px}
+.price b{font-family:"Libre Caslon Text",serif;font-size:44px;font-weight:400;color:#fff}
+.price span{color:#cfdcd4}
+.fine{font-size:14px;color:#b9cbc0;margin-top:14px}
+.tree{width:100%;height:auto;display:block}
+.tree .grow{transform-origin:200px 330px;animation:grow 1.4s ease-out both}
+@keyframes grow{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .pic{order:-1;max-width:360px}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">Heritage Project</div>
+      <h1>Give your family a private website for its whole history</h1>
+      <p class="lede">Start your tree on Ancestry and I'll help you build it out, then turn it into a private website the whole family can explore together. Relatives can add stories, photos and corrections. You own it.</p>
+      <div class="price"><b>$1,000</b><span>one time · up to 25 family members · 3 months of support</span></div>
+      <a class="btn buy" href="#">Buy as a gift</a> <a class="btn ghost" href="#request">Request a live demo</a>
+      <p class="fine">Give it as a gift now. Your site is ready about 2 weeks after you get started. Payment goes through Stripe's secure checkout.</p>
+    </div>
+    <div class="pic">
+      <svg class="tree" viewBox="0 0 400 380" role="img" aria-label="A family tree growing out of a gift box">
+        <defs>
+          <linearGradient id="trunk" x1="0" x2="1"><stop offset="0" stop-color="#7a5a2a"/><stop offset="1" stop-color="#b8913f"/></linearGradient>
+          <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f9a76"/><stop offset="1" stop-color="#2f6a4d"/></linearGradient>
+          <g id="plate"><rect x="-34" y="-11" width="68" height="22" rx="4" fill="#efe3c2" stroke="#b8913f" stroke-width="2"/><rect x="-22" y="-3" width="44" height="6" rx="3" fill="#c9b27a"/></g>
+        </defs>
+        <ellipse cx="200" cy="362" rx="150" ry="12" fill="#0f2c20" opacity=".55"/>
+        <g class="grow">
+          <circle cx="200" cy="140" r="120" fill="url(#leaf)" opacity=".35"/>
+          <path d="M200 300 C196 240 198 200 200 170 M200 210 C170 190 140 170 110 120 M200 210 C230 190 260 170 290 120 M200 170 C185 140 175 110 160 70 M200 170 C215 140 225 110 240 70 M110 120 C90 100 80 90 60 80 M290 120 C310 100 320 90 340 80" stroke="url(#trunk)" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <use href="#plate" x="60" y="80"/><use href="#plate" x="160" y="60"/><use href="#plate" x="240" y="60"/><use href="#plate" x="340" y="80"/>
+          <use href="#plate" x="110" y="124"/><use href="#plate" x="290" y="124"/><use href="#plate" x="200" y="168"/>
+        </g>
+        <rect x="140" y="296" width="120" height="62" rx="6" fill="#c0392b"/>
+        <rect x="140" y="296" width="120" height="62" rx="6" fill="#000" opacity=".12"/>
+        <rect x="132" y="284" width="136" height="22" rx="5" fill="#d9483a"/>
+        <rect x="192" y="284" width="16" height="74" fill="#e6cf97"/>
+        <path d="M200 284 C180 262 162 270 176 284 Z M200 284 C220 262 238 270 224 284 Z" fill="#e6cf97"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.demo{background:var(--tint)}
+.demo .sub{color:var(--soft);margin:10px 0 0;max-width:44em}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);margin-top:30px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 30px -12px rgba(15,40,30,.35);background:#fff}
+.shot figcaption{margin-top:12px}
+.shot b{display:block;font-family:"Libre Caslon Text",serif;font-weight:400;font-size:20px}
+.shot span{color:var(--soft);font-size:16px}
+@media(max-width:700px){.shots{grid-template-columns:1fr}}
+.req{margin-top:36px;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--brass);border-radius:10px;padding:clamp(20px,3vw,32px);max-width:720px}
+.req h3{font-size:26px}.req>p{color:var(--soft);margin:8px 0 18px}
+.f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f label{display:block;font-weight:600;font-size:15px}
+.f input{display:block;width:100%;margin-top:5px;min-height:46px;padding:0 12px;font:16px "Source Sans 3",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px}
+.f input:focus-visible{outline:2px solid var(--brass);outline-offset:1px}
+.f .full{grid-column:1/-1}
+.req .btn{margin-top:18px;background:var(--green);color:#fff}.req .btn:hover{background:var(--green2)}
+.done{display:none;margin-top:14px;font-weight:600}
+.pick{margin-top:20px}.pl{font-weight:600;font-size:15px}.pl span{font-weight:400;color:var(--soft)}
+.days{display:flex;gap:8px;margin-top:8px;padding-bottom:6px;overflow-x:auto;scroll-snap-type:x mandatory}
+.day{flex:none;scroll-snap-align:start;width:76px;min-height:64px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:15px/1.2 "Source Sans 3",sans-serif;cursor:pointer;padding:6px}
+.day b{display:block;font-size:20px;font-family:"Libre Caslon Text",serif;font-weight:400}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.slot{min-height:44px;min-width:92px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:600 16px "Source Sans 3",sans-serif;cursor:pointer;white-space:nowrap}
+.day[aria-selected=true],.slot[aria-selected=true]{background:var(--green);border-color:var(--green);color:#fff}
+.slot:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.day:focus-visible,.slot:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.tzn{margin:10px 0 0;color:var(--soft);font-size:15px;min-height:1.4em}
+@media(max-width:600px){.f{grid-template-columns:1fr}.btn.ghost{margin:12px 0 0}}
+</style>
+<section class="band demo" id="demo">
+  <div class="wrap">
+    <h2>See it in action</h2>
+    <p class="sub">These are screens from my own family's site, built the same way yours will be.</p>
+    <div class="shots">
+      <figure class="shot"><img src="demo/tree.jpg" alt="Family tree screen showing four generations of ancestors with photos" width="800" height="496" loading="lazy"><figcaption><b>The family tree</b><span>Click anyone to see their parents, kids and full profile. Each relative sees the tree from their own place in the family.</span></figcaption></figure>
+      <figure class="shot"><img src="demo/map.jpg" alt="Migration map showing the family's moves from Europe to America" width="800" height="496" loading="lazy"><figcaption><b>Migration map</b><span>Every birthplace and move on one map, from the 1400s to today. Press play to watch the family cross the ocean.</span></figcaption></figure>
+      <figure class="shot"><img src="demo/military.jpg" alt="Military service page listing family members by war" width="800" height="500" loading="lazy"><figcaption><b>Military service</b><span>Every veteran in the family, grouped by war, with how they're related to you.</span></figcaption></figure>
+      <figure class="shot"><img src="demo/stories.jpg" alt="Stories page with family histories, obituaries and newspaper clippings" width="800" height="496" loading="lazy"><figcaption><b>Stories and memoirs</b><span>Obituaries, newspaper clippings, letters and family stories, each linked to the people in them.</span></figcaption></figure>
+    </div>
+    <form class="req" id="request" novalidate>
+      <h3>Request a live demo</h3>
+      <p>Pick a time for a 15-minute screen-share tour of a real family site. I'll email you to confirm.</p>
+      <div class="f">
+        <label>Your name<input id="rn" autocomplete="name" required></label>
+        <label>Email<input id="re" type="email" autocomplete="email" required></label>
+        <label class="full">Family surname<input id="rs"></label>
+      </div>
+      <div class="pick">
+        <div class="pl">Pick a day and time <span>(Central Time)</span></div>
+        <div class="days" id="days" role="listbox" aria-label="Day"></div>
+        <div class="slots" id="slots" role="listbox" aria-label="Time"></div>
+        <p class="tzn" id="tzn"></p>
+      </div>
+      <button class="btn" type="submit">Request a demo</button>
+      <p class="done" id="rd"></p>
+    </form>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:30px}
+.item{border-top:3px solid var(--brass);padding-top:14px}
+.item p{margin:8px 0 0;color:var(--soft)}
+</style>
+<section class="band">
+  <div class="wrap">
+    <h2>What your family gets</h2>
+    <div class="grid" id="feat"></div>
+  </div>
+</section>
+
+<style>
+.steps{background:var(--tint)}
+.steps ol{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:52px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font:400 19px/38px "Libre Caslon Text",serif;text-align:center}
+.steps p{margin:6px 0 0;color:var(--soft)}
+</style>
+<section class="band steps">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol id="steps"></ol>
+  </div>
+</section>
+
+<style>
+.cost .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+table{width:100%;border-collapse:collapse;margin-top:22px}
+td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:last-child{text-align:right;white-space:nowrap;font-weight:600;padding-left:16px}
+.cost ul{margin:22px 0 0;padding-left:20px}.cost li{margin-bottom:8px}
+@media(max-width:760px){.cost .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band cost">
+  <div class="wrap">
+    <div>
+      <h2>What it costs</h2>
+      <table>
+        <tr><td>Building your site (one time)</td><td>$1,000</td></tr>
+        <tr><td>Hosting, domain and services, in your name and billed to you directly at cost</td><td>About $10/month</td></tr>
+      </table>
+      <p class="fine" style="color:var(--soft)">No subscription to me. I set everything up in your name with the lowest-cost providers I can find, with spending caps, so you're charged directly and the bill can't creep up.</p>
+    </div>
+    <div>
+      <h2>What's included</h2>
+      <ul id="inc"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{background:var(--tint)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:28px}
+details p{margin:10px 0 0;color:var(--soft);max-width:46em}
+</style>
+<section class="band faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <div id="qs" style="margin-top:18px"></div>
+  </div>
+</section>
+
+<style>
+.end{background:var(--green);color:#f4f1e8;text-align:center}
+.end h2{color:#fff}.end p{color:#d8e3dc;margin:14px auto 26px;max-width:36em}
+.note{display:none;margin-top:14px;color:#e6cf97}
+</style>
+<section class="band end">
+  <div class="wrap">
+    <h2>A gift the whole family keeps adding to</h2>
+    <p>$1,000 one time, up to 25 family members, 3 months of support, and the site is yours.</p>
+    <a class="btn buy" href="#">Buy as a gift</a> <a class="btn ghost" href="#request">Request a live demo</a>
+    <p class="note" id="note">Checkout is being set up. Check back shortly.</p>
+  </div>
+</section>
+
+<script>
+{
+// ===== Fill these two in =====
+// Stripe Payment Link, e.g. "https://buy.stripe.com/xxxx"
+const CHECKOUT_URL = "";
+// Where demo requests go, e.g. "you@example.com"
+const DEMO_EMAIL = "";
+// =============================
+
+const feat = [
+  ["Your tree, built out with you", "Start a tree on Ancestry with what you know. I'll help fill it in, then turn it into a website with every person, date, place, photo and source."],
+  ["Private to your family", "One family password gets relatives in. Search engines and strangers can't see it."],
+  ["Everyone can contribute", "Relatives make accounts and add themselves, their spouses and kids, stories, photos and corrections. You approve changes from a review page."],
+  ["Each person sees their own tree", "A cousin sees the tree from their place in the family, with their own grandparents and branches."],
+  ["Stories, photos and maps", "Profiles for every ancestor, a photo library, and a map of where the family lived and moved."],
+  ["Military service and notable ancestors", "Veterans and family members worth knowing about get highlighted on their own page."],
+];
+const steps = [
+  ["Buy it", "Check out securely. Tell me who the site is for and your family name."],
+  ["Start your tree", "Put the people you know on Ancestry. I'll send simple instructions, and you send any photos you have."],
+  ["I build it", "I help build out your tree, set up your site, and check every branch. About 2 weeks from start to finish."],
+  ["Invite the family", "You get the family password and a short guide. Relatives join from their phones in a few minutes."],
+];
+const inc = ["Help building out your tree", "Site setup with your full tree loaded", "Hosting set up in your name, with spending caps", "Up to 25 family member accounts", "Photos and documents from your Ancestry export", "Your own domain connected", "A short guide for running the site", "3 months of support after launch"];
+const qs = [
+  ["Do I need an Ancestry subscription?", "You need an Ancestry account with a tree started, even just a few generations. I'll help build it out from there and walk you through the rest."],
+  ["Who owns the site?", "You do. The hosting account is in your name, and your family's data stays yours."],
+  ["Who can see it?", "Only people with your family password. Living relatives' details are visible to everyone who has the password, so share it with family only."],
+  ["What if we have more than 25 people?", "Tell me before you buy and I'll quote larger families."],
+  ["When will it be ready?", "About 2 weeks from start to finish. Give it as a gift now and the family gets the site soon after."],
+  ["What does it cost after the first year?", "About $10 a month for hosting, the domain and services, all in your name and charged to you directly. Spending caps keep it from creeping up."],
+  ["Can I get a refund?", "Yes, a full refund if you change your mind before I start building your site."],
+];
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("feat").innerHTML = feat.map(([t, d]) => `<div class="item"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
+document.getElementById("steps").innerHTML = steps.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join("");
+document.getElementById("inc").innerHTML = inc.map((t) => `<li>${esc(t)}</li>`).join("");
+document.getElementById("qs").innerHTML = qs.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+
+// Demo slots: Monday to Saturday, these hours in Central Time, starting 24 hours from now
+const TZ = "America/Chicago", HOURS = [8, 10, 13, 17, 21];
+const partsAt = (t) => Object.fromEntries(new Intl.DateTimeFormat("en-US", {timeZone: TZ, hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric"}).formatToParts(t).map((p) => [p.type, +p.value]));
+const offsetAt = (t) => { const p = partsAt(t); return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - Math.floor(t / 60000) * 60000; };
+const central = (y, m, d, h) => { let t = Date.UTC(y, m - 1, d, h); t -= offsetAt(t); return t; };
+const label = (t) => new Intl.DateTimeFormat("en-US", {timeZone: TZ, weekday: "long", month: "long", day: "numeric", hour: "numeric", minute: "2-digit"}).format(t);
+const hourLabel = (h) => `${h % 12 || 12}:00 ${h < 12 ? "am" : "pm"}`;
+const earliest = Date.now() + 24 * 3600 * 1000;
+const today = partsAt(Date.now());
+const dayList = [];
+for (let i = 0; dayList.length < 12 && i < 21; i++) {
+  const dt = new Date(Date.UTC(today.year, today.month - 1, today.day + i));
+  if (dt.getUTCDay() === 0) continue;
+  const y = dt.getUTCFullYear(), m = dt.getUTCMonth() + 1, d = dt.getUTCDate();
+  const slots = HOURS.map((h) => ({h, t: central(y, m, d, h)}));
+  if (slots.every((s) => s.t < earliest)) continue;
+  dayList.push({dt, slots});
+}
+let dayIdx = 0, picked = null;
+const localTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+function renderDays() {
+  document.getElementById("days").innerHTML = dayList.map((x, i) => `<button type="button" class="day" role="option" aria-selected="${i === dayIdx}" data-i="${i}">${x.dt.toLocaleDateString("en-US", {weekday: "short", timeZone: "UTC"})}<b>${x.dt.getUTCDate()}</b>${x.dt.toLocaleDateString("en-US", {month: "short", timeZone: "UTC"})}</button>`).join("");
+  const day = dayList[dayIdx];
+  document.getElementById("slots").innerHTML = day ? day.slots.map((s) => `<button type="button" class="slot" role="option" aria-selected="${picked === s.t}" data-t="${s.t}" ${s.t < earliest ? "disabled" : ""}>${hourLabel(s.h)}</button>`).join("") : "";
+  const tzn = document.getElementById("tzn");
+  if (picked && localTz !== TZ) tzn.textContent = `That's ${new Date(picked).toLocaleString("en-US", {weekday: "short", hour: "numeric", minute: "2-digit", timeZoneName: "short"})} where you are.`;
+  else tzn.textContent = picked ? `You picked ${label(picked)}.` : "";
+}
+document.getElementById("days").addEventListener("click", (e) => { const b = e.target.closest(".day"); if (!b) return; dayIdx = +b.dataset.i; renderDays(); });
+document.getElementById("slots").addEventListener("click", (e) => { const b = e.target.closest(".slot"); if (!b || b.disabled) return; picked = +b.dataset.t; renderDays(); });
+renderDays();
+
+document.getElementById("request").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const v = (id) => document.getElementById(id).value.trim();
+  const out = document.getElementById("rd");
+  out.style.display = "block";
+  if (!v("rn") || !/^\S+@\S+\.\S+$/.test(v("re"))) { out.textContent = "Please add your name and a valid email."; return; }
+  if (!DEMO_EMAIL) { out.textContent = "Demo requests open shortly. Please check back soon."; return; }
+  if (!picked) { out.textContent = "Please pick a day and time."; return; }
+  const body = `Name: ${v("rn")}\nEmail: ${v("re")}\nFamily surname: ${v("rs")}\nRequested time: ${label(picked)} Central Time`;
+  window.location.href = `mailto:${DEMO_EMAIL}?subject=${encodeURIComponent("Heritage Project demo request")}&body=${encodeURIComponent(body)}`;
+  out.textContent = `Your email app should open with the request filled in. If it doesn't, email ${DEMO_EMAIL} with your name and the time you picked.`;
+});
+
+for (const b of document.querySelectorAll(".buy")) {
+  if (CHECKOUT_URL) b.href = CHECKOUT_URL;
+  else b.addEventListener("click", (e) => { e.preventDefault(); document.getElementById("note").style.display = "block"; document.querySelector(".end").scrollIntoView({behavior: "smooth"}); });
+}
+}
+</script>
+</body>
+</html>
